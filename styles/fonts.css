@@ -1,0 +1,76 @@
+@font-face {
+  font-family: 'Roboto';
+  font-weight: 200;
+  src: url('/media/ui/Roboto-Thin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Roboto';
+  font-weight: 200;
+  font-style: italic;
+  src: url('/media/ui/Roboto-Thin-Italic.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Roboto';
+  font-weight: 300;
+  src: url('/media/ui/Roboto-Light.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-style: italic;
+  src: url('/media/ui/Roboto-Light-Italic.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Roboto';
+  font-weight: 400;
+  src: url('/media/ui/Roboto-Regular.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Roboto';
+  font-weight: 400;
+  font-style: italic;
+  src: url('/media/ui/Roboto-Regular-Italic.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Roboto';
+  font-weight: 500;
+  src: url('/media/ui/Roboto-Medium.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Roboto';
+  font-weight: 500;
+  font-style: italic;
+  src: url('/media/ui/Roboto-Medium-Italic.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Roboto';
+  font-weight: 600;
+  src: url('/media/ui/Roboto-Bold.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Roboto';
+  font-weight: 600;
+  font-style: italic;
+  src: url('/media/ui/Roboto-Bold-Italic.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Roboto';
+  font-weight: 800;
+  src: url('/media/ui/Roboto-Black.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Roboto';
+  font-weight: 800;
+  font-style: italic;
+  src: url('/media/ui/Roboto-Black-Italic.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Poiret One';
+  font-weight: 400;
+  src: url('/media/ui/Poiret-One-Regular.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Abril Fatface';
+  font-weight: 400;
+  src: url('/media/ui/Abril-Fatface-Regular.woff2') format('woff2');
+}

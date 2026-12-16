@@ -253,7 +253,57 @@
     
 
     <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="canonical" href="https://alisahe94.github.io/"></head>
+  <link rel="canonical" href="https://alisahe94.github.io/">
+    <style id="portfolio-category-labels">
+      .portfolio.thumbs a.category-thumb { isolation: isolate; overflow: hidden; }
+      .portfolio.thumbs a.category-thumb > .overlay {
+        z-index: 1;
+        opacity: 0;
+        visibility: hidden;
+      }
+      .portfolio.thumbs a.category-thumb > .content.text {
+        visibility: hidden;
+        opacity: 0;
+        pointer-events: none;
+        align-items: center;
+        text-align: center;
+      }
+      .portfolio.thumbs a.category-thumb > .content.text > h3 {
+        margin: 0;
+        overflow-wrap: anywhere;
+        font-size: clamp(1rem, 5vw, 1.25em);
+        color: #fff;
+      }
+      .portfolio.thumbs a.category-thumb:is(:hover, :focus-visible) > .overlay {
+        visibility: visible;
+        opacity: var(--thumb-hover-overlay-opacity, .75);
+      }
+      .portfolio.thumbs a.category-thumb:is(:hover, :focus-visible) > .content.text {
+        visibility: visible;
+        opacity: 1;
+        transform: none;
+      }
+      @media (hover: none) {
+        .portfolio.thumbs a.category-thumb > .content.text {
+          visibility: visible;
+          opacity: 1;
+          transform: none;
+          inset: auto 0 0;
+          padding: .85em .55em .45em;
+          font-size: clamp(12px, 3.7vw, 18px);
+          justify-content: center;
+          background: linear-gradient(transparent, rgba(0, 0, 0, .86));
+        }
+        .portfolio.thumbs a.category-thumb > .content.text > h3 {
+          font-size: 1em !important;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .portfolio.thumbs a.category-thumb > .overlay,
+        .portfolio.thumbs a.category-thumb > .content.text { transition: none; }
+      }
+    </style>
+</head>
 
   <body class="site desktop  " data-min-contrast="0.05">
     <div class="page loading" style="background:#ffffff;--background-color:#ffffff;">
@@ -531,7 +581,7 @@
 <carbon-grid id="grid_0000000mobv000000000a2" style="--gap-x:20px;--gap-y:20px;display:grid;width:100%;grid-gap:var(--gap-x, 0px) var(--gap-y, 0px);grid-auto-columns:1fr;">
 <carbon-item class="floating" style="grid-area:3 / 1 / 10 / 6">
 
-      <a class="thumb_0000000mobv00000000044 thumb box" style="aspect-ratio:5/7" href="/poster-design-1/">
+      <a class="thumb_0000000mobv00000000044 thumb box category-thumb" aria-label="Poster Design" style="aspect-ratio:5/7" href="/poster-design-1/">
   
   
   
@@ -567,7 +617,7 @@
     </carbon-item>
 <carbon-item class="floating" style="grid-area:1 / 7 / 8 / 12">
 
-      <a class="thumb_0000000mobv0000000002t thumb box" style="aspect-ratio:5/7" href="/drawings/">
+      <a class="thumb_0000000mobv0000000002t thumb box category-thumb" aria-label="Drawings" style="aspect-ratio:5/7" href="/drawings/">
   
   
   
@@ -603,7 +653,7 @@
     </carbon-item>
 <carbon-item class="floating" style="grid-area:9 / 7 / 16 / 12">
 
-      <a class="thumb_0000000mobv0000000001e thumb box" style="aspect-ratio:5/7" href="/photography/">
+      <a class="thumb_0000000mobv0000000001e thumb box category-thumb" aria-label="Photography" style="aspect-ratio:5/7" href="/photography/">
   
   
   
@@ -639,7 +689,7 @@
     </carbon-item>
 <carbon-item class="floating" style="grid-area:11 / 1 / 18 / 6">
 
-      <a class="thumb_0000000mobv0000000006i thumb box" style="aspect-ratio:5/7" href="/other-designs/">
+      <a class="thumb_0000000mobv0000000006i thumb box category-thumb" aria-label="Other Designs" style="aspect-ratio:5/7" href="/other-designs/">
   
   
   
@@ -675,7 +725,7 @@
     </carbon-item>
 <carbon-item class="floating" style="grid-area:19 / 1 / 26 / 6">
 
-      <a class="thumb_0000000mobv0000000003s thumb box" style="aspect-ratio:5/7" href="/photoshop/">
+      <a class="thumb_0000000mobv0000000003s thumb box category-thumb" aria-label="Photoshop" style="aspect-ratio:5/7" href="/photoshop/">
   
   
   
